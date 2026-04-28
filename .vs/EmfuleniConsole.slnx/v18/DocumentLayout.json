@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D74BD358-3B8A-4D44-B856-497401341207}|EmfuleniConsole\\EmfuleniMunicipality.csproj|c:\\users\\carbo\\source\\repos\\emfuleniconsole\\emfuleniconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D74BD358-3B8A-4D44-B856-497401341207}|EmfuleniConsole\\EmfuleniMunicipality.csproj|solutionrelative:emfuleniconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D74BD358-3B8A-4D44-B856-497401341207}|EmfuleniConsole\\EmfuleniMunicipality.csproj|C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\emfuleniconsole\\resident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D74BD358-3B8A-4D44-B856-497401341207}|EmfuleniConsole\\EmfuleniMunicipality.csproj|solutionrelative:emfuleniconsole\\resident.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D74BD358-3B8A-4D44-B856-497401341207}|EmfuleniConsole\\EmfuleniMunicipality.csproj|C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\emfuleniconsole\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D74BD358-3B8A-4D44-B856-497401341207}|EmfuleniConsole\\EmfuleniMunicipality.csproj|solutionrelative:emfuleniconsole\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D74BD358-3B8A-4D44-B856-497401341207}|EmfuleniConsole\\EmfuleniMunicipality.csproj|C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\emfuleniconsole\\utilitiesmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D74BD358-3B8A-4D44-B856-497401341207}|EmfuleniConsole\\EmfuleniMunicipality.csproj|solutionrelative:emfuleniconsole\\utilitiesmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UtilitiesManager.cs",
+              "DocumentMoniker": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\EmfuleniConsole\\UtilitiesManager.cs",
+              "RelativeDocumentMoniker": "EmfuleniConsole\\UtilitiesManager.cs",
+              "ToolTip": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\EmfuleniConsole\\UtilitiesManager.cs",
+              "RelativeToolTip": "EmfuleniConsole\\UtilitiesManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:52:52.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceRequest.cs",
+              "DocumentMoniker": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\EmfuleniConsole\\ServiceRequest.cs",
+              "RelativeDocumentMoniker": "EmfuleniConsole\\ServiceRequest.cs",
+              "ToolTip": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\EmfuleniConsole\\ServiceRequest.cs",
+              "RelativeToolTip": "EmfuleniConsole\\ServiceRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:52:05.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Resident.cs",
+              "DocumentMoniker": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\EmfuleniConsole\\Resident.cs",
+              "RelativeDocumentMoniker": "EmfuleniConsole\\Resident.cs",
+              "ToolTip": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\EmfuleniConsole\\Resident.cs",
+              "RelativeToolTip": "EmfuleniConsole\\Resident.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:51:14.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\EmfuleniConsole\\Program.cs",
+              "RelativeDocumentMoniker": "EmfuleniConsole\\Program.cs",
+              "ToolTip": "C:\\Users\\carbo\\source\\repos\\EmfuleniConsole\\EmfuleniConsole\\Program.cs",
+              "RelativeToolTip": "EmfuleniConsole\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:47:47.68Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

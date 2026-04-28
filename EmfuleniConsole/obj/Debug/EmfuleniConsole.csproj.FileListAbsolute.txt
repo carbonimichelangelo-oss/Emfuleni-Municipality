@@ -1,0 +1,2 @@
+C:\Users\carbo\source\repos\EmfuleniConsole\EmfuleniConsole\obj\Debug\EmfuleniConsole.csproj.AssemblyReference.cache
+C:\Users\carbo\source\repos\EmfuleniConsole\EmfuleniConsole\obj\Debug\EmfuleniConsole.csproj.CoreCompileInputs.cache
